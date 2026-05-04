@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: white;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 15px;
+  font-size: 28px;
+}
+
+.game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.board {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(8, 70px);
+  gap: 12px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 30px rgba(0,0,0,0.5);
+}
+
+.pit {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #1e293b, #020617);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.pit:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px cyan;
+}
+
+.active {
+  outline: 3px solid #22c55e;
+  box-shadow: 0 0 15px #22c55e;
+}
+
+.top {
+  background: linear-gradient(145deg, #7f1d1d, #020617);
+}
+
+.bottom {
+  background: linear-gradient(145deg, #1d4ed8, #020617);
+}
+
+.panel {
+  margin-top: 20px;
+  padding: 15px 25px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+}
+
+.player1 { color: #3b82f6; }
+.player2 { color: #ef4444; }
+
+button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #22c55e;
+  color: white;
+  cursor: pointer;
+}
